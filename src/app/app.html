@@ -1,0 +1,26 @@
+<div class="contenedor">
+
+  <div class="card">
+
+    <h1>💵 Calculadora de Propinas</h1>
+
+    <label>Total de la cuenta</label>
+    <input type="number" [(ngModel)]="totalCuenta" placeholder="Ej: 500">
+
+    <label>Selecciona porcentaje</label>
+    <select [(ngModel)]="porcentaje">
+      <option value="10">10%</option>
+      <option value="15">15%</option>
+      <option value="20">20%</option>
+    </select>
+
+    <button (click)="calcular()">Calcular</button>
+
+    <div class="resultados" *ngIf="propina > 0">
+      <p>Propina: ${{ propina }}</p>
+      <p class="total">Total a pagar: ${{ totalFinal }}</p>
+    </div>
+
+  </div>
+
+</div>
